@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>cn.ithrg</groupId>
+    <artifactId>day06</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <dependencies>
+
+        <!--1、lombok-->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <version>1.18.38</version>
+        </dependency>
+
+
+        <!-- 特性：依赖管理：我们导入一个依赖，其相关的依赖也会一并导入 -->
+        <!--
+            处理依赖冲突问题：
+                （1）：直接依赖和间接依赖冲突，以直接为主
+                （2）：直接依赖冲突，后面的会覆盖前面的
+                （3）：间接依赖和间接依赖冲突，层级浅优先（以传递路径短的为主）
+                （4）：间接依赖和间接依赖冲突，但层级一致，则声明优先
+        -->
+        <!-- 依赖范围-->
+
+
+        <dependency>
+            <groupId>cn.ithrg</groupId>
+            <artifactId>day05_maven</artifactId>
+            <version>1.0-SNAPSHOT</version>
+            <scope>test</scope>
+        </dependency>
+
+
+    </dependencies>
+</project>

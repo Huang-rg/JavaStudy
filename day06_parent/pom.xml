@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>cn.ithrg</groupId>
+    <artifactId>day06_parent</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <!--这个特殊的父工程只是为了聚合多个子工程使用，需要将打包方式设置为pom才行-->
+    <packaging>pom</packaging>
+
+
+    <!--    统一的版本管理-->
+    <properties>
+        <mysql.version>8.0.23</mysql.version>
+    </properties>
+
+    <!--
+        目标：maven的聚合作用，可以聚合多个子工程，实现一键构建的效果
+       -->
+    <modules>
+        <module>../day06_test03</module>
+        <module>../day06_test02</module>
+        <module>../day06_test01</module>
+    </modules>
+
+    <!--    目标：在父工程设置依赖，给子工程使用，子工程必须继承父工程-->
+
+    <!--
+        家产：可以被子类直接继承使用，共享的依赖其实都是家产
+            在父工程中<dependencies>这个标签，定义的都是家产，子工程可以继承使用
+            注意：只有当所有子类都要使用的东西才放到家产中，否则不要放！！！
+
+        家规：不能被子类直接继承，但是，限制子类使用坐标的版本信息。
+            在父工程中的<dependencyManagement>中<dependencies>做家规管理
+    -->
+
+    <dependencies>
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <version>1.18.24</version>
+        </dependency>
+    </dependencies>
+
+    <dependencyManagement>
+        <dependencies>
+            <!--导入MySQL的jar驱动包-->
+            <dependency>
+                <groupId>mysql</groupId>
+                <artifactId>mysql-connector-java</artifactId>
+                <version>${mysql.version}</version>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
+
+</project>

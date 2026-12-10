@@ -38,5 +38,18 @@
             <artifactId>slf4j-api</artifactId>
             <!-- 版本号可以省略，Spring Boot 的父工程会管理版本 -->
         </dependency>
+
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+        </dependency>
+
+        <!--导入lombok-->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+        </dependency>
+
+
     </dependencies>
 </project>
