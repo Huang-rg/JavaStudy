@@ -26,7 +26,9 @@ import java.util.List;
                 （2） 使用 @Qualifier("beanName")根据名字注入
                 （3） 标注 bean 的优先级，@Primary（带@Primary的优先级最高）
                 （4） 使用 @Resource(name = "beanName") 根据名字注入
-
+    关于我自己的一点理解：
+        @Component 一般是 service 层使用的，@Autowired 一般是 controller 层使用的，
+        我们为了保证未来切换服务的时候，只去修改 service 层，而不去修改 controller 层。
  */
 // 标注是一个应用接口类
 @RestController

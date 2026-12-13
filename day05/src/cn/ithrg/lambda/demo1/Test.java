@@ -1,11 +1,10 @@
 package cn.ithrg1.lambda.demo1;
+
 /*
     目标:
         lambda是jdk8出现的新特性,用于简化函数式接口的匿名内部类的简化写法
-
     函数式接口:
         有且只有一个抽象方法的接口我们称为函数式接口, 和其他因素无关, 可以通过@FunctionalInterface修饰检验是否正确
-
  */
 public class Test {
     public static void main(String[] args) {

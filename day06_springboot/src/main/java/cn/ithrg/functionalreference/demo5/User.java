@@ -1,4 +1,4 @@
-package cn.ithrg.functionalreference.dmo5;
+package cn.ithrg.functionalreference.demo5;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
