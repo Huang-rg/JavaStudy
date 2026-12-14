@@ -3,6 +3,8 @@ package cn.ithrg.dao;
 import cn.ithrg.pojo.Student;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 import org.apache.ibatis.annotations.Mapper;
+
+import java.util.List;
 /*
 我写的笔记：
     1、注意：接口和接口之间的关系叫继承

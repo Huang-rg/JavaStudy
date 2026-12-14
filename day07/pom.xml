@@ -49,6 +49,12 @@
             <artifactId>mybatis-plus-spring-boot3-starter</artifactId>
             <version>3.5.19</version>
         </dependency>
+        <!--引入 mybatis-plus 的分页插件 jsqlparser 依赖-->
+        <dependency>
+            <groupId>com.baomidou</groupId>
+            <artifactId>mybatis-plus-jsqlparser</artifactId>
+            <version>3.5.19</version>
+        </dependency>
 
 
     </dependencies>
