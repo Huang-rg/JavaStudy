@@ -1,3 +1,4 @@
+// 这是一个 SpringBoot 的启动类
 package cn.ithrg;
 
 import org.springframework.boot.SpringApplication;
