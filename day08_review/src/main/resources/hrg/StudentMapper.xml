@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?><!--文档注释：规定编码是 UTF-8-->
+<!--多表查询（或者统计相关的时候）就是适合使用 XML （单表操作，mp 完全能解决）-->
+<!-- 引入 mybatis 的 xml 方式配置 sql 的约束-->
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="cn.ithrg.mapper.StudentMapper"><!--namespace 要和接口的全类保持一致-->
+    <select id="findAll" resultType="cn.ithrg.pojo.Student">
+        select *
+        from hm_student
+    </select>
+
+</mapper>

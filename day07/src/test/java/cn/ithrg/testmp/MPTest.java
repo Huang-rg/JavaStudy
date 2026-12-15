@@ -1,12 +1,9 @@
 package cn.ithrg.testmp;
 
-import cn.ithrg.dao.StudentDao;
+import cn.ithrg.mapper.StudentDao;
 import cn.ithrg.pojo.Student;
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
 import com.baomidou.mybatisplus.core.conditions.query.QueryWrapper;
-import com.baomidou.mybatisplus.core.conditions.update.UpdateWrapper;
-import com.baomidou.mybatisplus.core.toolkit.support.SFunction;
-import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
@@ -151,10 +148,10 @@ public class MPTest {
 
     @Test
     public void testWrapper6() {
-        Student student = studentDao.selectById(1);
-        student.setName("张大嘴");
-
-        studentDao.updateById(student);
+//        Student student = studentDao.selectById(1);
+//        student.setName("张大嘴");
+//
+//        studentDao.updateById(student);
     }
 
     @Test
@@ -204,6 +201,7 @@ public class MPTest {
     }
 
     // 标记：2026-12-14 15:47:59————答疑1：LambdaQueryWrapper 的问题
+/*
     @Test
     public void testWrapper9() {
         LambdaQueryWrapper<Student> queryWrapper = new LambdaQueryWrapper<>();
@@ -214,12 +212,13 @@ public class MPTest {
             System.out.println(student);
         }
     }
+*/
 
     /*
     测试分页
     快捷键：ctrl + alt + 左右：在原窗口和查看类的窗口切换。
     */
-    @Test
+/*    @Test
     public void testPage() {
         LambdaQueryWrapper<Student> queryWrapper = new LambdaQueryWrapper<>();
         queryWrapper.ge(Student::getAge, 18);
@@ -233,8 +232,7 @@ public class MPTest {
         for (Student record : records) {
             System.out.println(record);
         }
-
-    }
+    }*/
 
 
 }

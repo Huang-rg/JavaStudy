@@ -1,11 +1,9 @@
-package cn.ithrg.dao;
+package cn.ithrg.mapper;
 
 import cn.ithrg.pojo.User;
 
-import java.util.ArrayList;
 import java.util.List;
 
-import org.springframework.stereotype.Component;
 import org.springframework.stereotype.Repository;
 
 //@Component // 标注这个需要被 Spring 创建对象，并且将对象存入到 ioc 容器中，可以将后期被别人获取
