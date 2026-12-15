@@ -10,4 +10,25 @@
         from hm_student
     </select>
 
+    <!--
+        mybatis 获取参数的内容#{参数名}
+        如何将多个内容拼接成一个整体
+        concat(内容1， 内容2)
+        动态 sql 的标签：
+            <if test="参数 != null"></if> 动态拼接条件
+            <where></where> 可以去除多余的 and
+    -->
+    <select id="findByCondition" resultType="cn.ithrg.pojo.Student"><!-- 由于还是查询所以要补充返回值类型 resultType-->
+        <!--select * from student where name like concat('%', #{name}, '%') and age = #{age}-->
+        select * from student
+        <where>
+            <if test="name != null and name != ''">
+                name like concat('%', #{name}, '%')
+            </if>
+            <if test="age != null">
+                and age = #{age}
+            </if>
+        </where>
+    </select>
+
 </mapper>

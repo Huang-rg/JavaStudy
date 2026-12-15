@@ -17,11 +17,13 @@ import java.util.List;
     4、查询的话需要设置 resultType 属性，设置为实体的全类名。
 */
 
-
 @Mapper
 public interface StudentMapper extends BaseMapper<Student> {
     // select * from Student
     // 自己手写 SQL 语句
 //    @Select("select * from hm_student")————当你选择使用 XML 方式配置 SQL 语句时，这里就不用了
     List<Student> findAll();
+
+    // xml 的单表查询
+    public List<Student> findByCondition(String name, Integer age);
 }

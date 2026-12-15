@@ -1,6 +1,6 @@
 package cn.ithrg.testmp;
 
-import cn.ithrg.mapper.StudentDao;
+//import cn.ithrg.mapper.StudentDao;
 import cn.ithrg.pojo.Student;
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
 import com.baomidou.mybatisplus.core.conditions.query.QueryWrapper;
@@ -15,7 +15,7 @@ public class MPTest {
 
     // 注入 dao 层的接口的实现类对象
     @Autowired
-    private StudentDao studentDao;
+//    private StudentDao studentDao;
 
     // 编写测试方法
     @Test
