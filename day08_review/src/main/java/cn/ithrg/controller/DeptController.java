@@ -1,7 +1,7 @@
 // 部门列表查询接口
 package cn.ithrg.controller;
 
-import cn.ithrg.Result;
+import cn.ithrg.pojo.Result;
 import org.springframework.format.annotation.DateTimeFormat;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
