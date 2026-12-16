@@ -26,4 +26,7 @@ public interface StudentMapper extends BaseMapper<Student> {
 
     // xml 的单表查询
     public List<Student> findByCondition(String name, Integer age);
+
+    public int deleteByAge(Integer...ages); // Integer...ids 是可变参，本质上是一个数组，可以储存多个相同类型数据的容器，
+
 }

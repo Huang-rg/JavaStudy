@@ -36,7 +36,7 @@ public class StudentMapperTest {
 
     @Test
     public void testAdd() {
-        Student student = new Student(null, "小黄", 22);
+        Student student = new Student(null, "小黄人", 98);
 
         int result = studentMapper.insert(student);
         System.out.println("添加结果：" + result);

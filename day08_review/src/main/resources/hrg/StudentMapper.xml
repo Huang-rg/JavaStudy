@@ -31,4 +31,19 @@
         </where>
     </select>
 
+    <!--
+        <forEach>
+            collection: 设置要遍历的集合或数组
+            item: 遍历出来的元素
+            open: 设置以指定内容开头
+            close: 设置以指定内容结尾
+            separator: 元素之间的分隔符
+    -->
+    <delete id="deleteByAge"><!-- 注意：增删改不需要加 resultType -->
+        delete from hm_student where age in
+        <foreach collection="ages" item="age" open="(" close=")" separator=",">
+            #{age}
+        </foreach>
+    </delete>
+
 </mapper>
